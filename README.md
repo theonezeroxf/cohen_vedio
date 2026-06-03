@@ -1,13 +1,15 @@
 # cohen_vedio.skill
 
-A reusable skill for turning chapter-based fiction into video/comic visual production assets:
+A reusable skill for turning chapter-based fiction into a complete comic episode production package.
 
-1. chapter extraction
-2. 1000-character cinematic visual description
-3. key comic scene planning
-4. AI image prompt generation
-5. transition panel insertion
-6. Chinese narration/caption writing
-7. final comic ordering
+The project workflow is now centered on chapter-by-chapter comic creation.
+Before execution, ask whether the user wants to generate a comic, a comic video, or both. The default is to generate both the comic and the comic video; if the user explicitly chooses comic-only, generate only the comic.
+
+1. write one video-picture text description for each chapter
+2. call `img-gen` from those descriptions to generate several key images per chapter
+3. insert extra bridging images between generated images so the comic reads continuously
+4. add matching Chinese narration/caption text to every image
+5. assemble the ordered images and captions into one complete comic episode
+6. turn the comic episode into a 2–8 minute video by splitting it into one-minute HyperFrame subvideos and merging them
 
 Main instructions are in `SKILL.md`.
